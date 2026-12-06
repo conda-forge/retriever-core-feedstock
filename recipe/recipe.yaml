@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.4"
+  version: "0.1.0"
   python_min: "3.11"
 
 recipe:
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/r/retriever-core/retriever_core-${{ version }}.tar.gz
-  sha256: e8739f3bcb3e4ae80ff89d78f28606d29b1cbb24231a0f8b3966cb3857fb41f2
+  sha256: 510a35f5f9c8bf32f70dfcf64cfc8586a07b375912808b31329974b79b71d55c
 
 build:
   number: 0
